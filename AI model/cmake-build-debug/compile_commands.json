@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/djpanda/CLionProjects/untitled2/cmake-build-debug",
+  "command": "/usr/bin/g++ -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles/untitled2.dir/main.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/untitled2.dir/main.cpp.o -c /home/djpanda/CLionProjects/untitled2/main.cpp",
+  "file": "/home/djpanda/CLionProjects/untitled2/main.cpp",
+  "output": "/home/djpanda/CLionProjects/untitled2/cmake-build-debug/CMakeFiles/untitled2.dir/main.cpp.o"
+}
+]
